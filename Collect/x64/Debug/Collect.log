@@ -1,0 +1,19 @@
+﻿  pch.cpp
+  AssemblyInfo.cpp
+  CppCLR_WinformsProjekt.cpp
+C:\Users\HP\Downloads\Yapay Sinir Ağları Ödev\Collect_Data (4)\Collect_Data\Collect\Form1.h(1122,84): warning C4244: 'bağımsız değişken': 'float' - 'int' dönüşümü; veri kaybı olabilir
+  (compiling source file '/CppCLR_WinformsProjekt.cpp')
+  
+C:\Users\HP\Downloads\Yapay Sinir Ağları Ödev\Collect_Data (4)\Collect_Data\Collect\Form1.h(1122,46): warning C4244: 'bağımsız değişken': 'float' - 'int' dönüşümü; veri kaybı olabilir
+  (compiling source file '/CppCLR_WinformsProjekt.cpp')
+  
+C:\Users\HP\Downloads\Yapay Sinir Ağları Ödev\Collect_Data (4)\Collect_Data\Collect\Form1.h(1122,39): warning C4244: 'bağımsız değişken': 'float' - 'int' dönüşümü; veri kaybı olabilir
+  (compiling source file '/CppCLR_WinformsProjekt.cpp')
+  
+  Form1.cpp
+  MNIST.cpp
+  Process.cpp
+  Kod Üretiliyor...
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  AssemblyInfo.obj : MSIL modülü ile karşılaşıldı; MSIL için artımlı bağlama devre dışı bırakıldı; tam bağlantı gerçekleştiriliyor
+  Collect.vcxproj -> C:\Users\HP\Downloads\Yapay Sinir Ağları Ödev\Collect_Data (4)\Collect_Data\x64\Debug\Collect.exe
